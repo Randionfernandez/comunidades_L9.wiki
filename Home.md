@@ -17,4 +17,4 @@
 * [Propietarios online (python)](https://www.propietariosonline.com/)
 
 ## Anexos
-[Códigos de provincias, municipios, postales, etc.](https://github.com/inigoflores/ds-codigos-postales-ine-es)
+[Códigos postales, de provincias, municipios, etc.](https://github.com/inigoflores/ds-codigos-postales-ine-es)
