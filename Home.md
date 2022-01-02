@@ -4,6 +4,7 @@
 * Laravel 8.76+
 * Jetstream con livewire, exclusivamente para autenticación
 * Bootstrap 4.6+
+* Plantilla AdminLTE 3.1+
 * SGBD PostgreSQL 12.0+
 
 ## Formación inicial
