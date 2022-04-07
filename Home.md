@@ -1,7 +1,7 @@
 # Administración de comunidades
 ## Requisitos técnicos
-* PHP 7.4+ | 8.0+
-* Laravel 8.76+
+* PHP 8.1+
+* Laravel 9.7+
 * Jetstream con livewire, exclusivamente para autenticación
 * Bootstrap 4.6+
 * Plantilla AdminLTE 3.1+
