@@ -1,0 +1,5 @@
+Para registrarse como usuario, solo se necesita un email, que actuará como identificador de cliente.
+Cualquier usuario puede crear una comunidad y automáticamente pasará a tener el rol de administrador.
+Existe un límite en la creación de comunidades gratuitas definido en la variable MAX_FREE_COMMUNITIES del fichero .env
+Pueden contratarse licencias ( de pago) para crear un número determinado de comunidades, que estarán vinculadas a una cuenta de cliente.
+Un cliente puede tener más de un usuario, pero un usuario únicamente pertenecerá a un cliente, ( por ejemplo, una empresa que se dedique a la administración de fincas). Si un usuario trabajase para varias administraciones de fincas, ( caso que consideramos altamente improbable, tal y como está planteada la aplicación), debería de tener una cuenta de usuario por cliente.
